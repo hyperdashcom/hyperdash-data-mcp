@@ -1,6 +1,6 @@
-# Hyperdash Data: Hyperliquid MCP server
+# Hyperliquid MCP Server by Hyperdash
 
-Live and historical Hyperliquid data for AI agents: markets, wallets, liquidations and analytics.
+Hyperliquid MCP server with live and historical market, wallet and liquidation data for AI agents.
 
 Hyperdash Data is a hosted MCP server. Connect Claude, ChatGPT, Claude Code, Codex or Cursor to it and ask about any Hyperliquid market, wallet or trader:
 

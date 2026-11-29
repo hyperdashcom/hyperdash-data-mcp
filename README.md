@@ -1,4 +1,4 @@
-# Hyperdash Data MCP server
+# Hyperdash Data: Hyperliquid MCP server
 
 Live and historical Hyperliquid data for AI agents: markets, wallets, liquidations and analytics.
 

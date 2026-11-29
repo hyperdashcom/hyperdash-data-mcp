@@ -99,4 +99,4 @@ Every MCP call uses your workspace's credits. To keep an agent inside a budget, 
 - Data API: https://hyperdash.com/products/data/api
 - Pricing: https://hyperdash.com/pricing
 - Need a feed or dataset that is not in the public API? Hyperdash's integration team can add it to any plan: sales@hyperdash.com
-- Official MCP Registry name: `com.hyperdash/data`
+- Official MCP Registry name: `com.hyperdash/data-for-hyperliquid`

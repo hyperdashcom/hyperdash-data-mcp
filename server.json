@@ -1,8 +1,8 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "com.hyperdash/hyperliquid-data",
-  "title": "Hyperliquid Data by Hyperdash",
-  "description": "Live and historical Hyperliquid data for AI agents: markets, wallets, liquidations and analytics.",
+  "title": "Hyperliquid MCP Server by Hyperdash",
+  "description": "Hyperliquid MCP server with live and historical market, wallet and liquidation data for AI agents.",
   "websiteUrl": "https://docs.hyperdash.com/data-api/mcp",
   "version": "1.0.0",
   "icons": [
